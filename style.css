@@ -1,0 +1,40 @@
+:root {
+    --bg-dark: #0f111a;
+    --glass: rgba(30, 33, 50, 0.85);
+    --primary: #00d2ff;
+    --accent: #9d50bb;
+    --text: #e0e6ed;
+}
+
+body {
+    background: var(--bg-dark);
+    background-image: radial-gradient(circle at 10% 20%, #161b33 0%, #0f111a 100%);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+}
+
+.glass-card {
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+.btn-piml {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    border: none; color: white; font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.btn-piml:hover { transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,210,255,0.4); }
+
+.form-control {
+    background: rgba(0,0,0,0.4);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: white;
+}
+
+.form-control:focus { background: rgba(0,0,0,0.6); color: white; border-color: var(--primary); }
